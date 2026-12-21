@@ -5,17 +5,17 @@
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { background: transparent; overflow: hidden; }
-  .marquee { width: 100%; overflow: hidden; position: relative; }
+  .marquee { width: 100%; overflow: hidden; }
   .marquee-track {
     display: flex;
     width: max-content;
-    gap: 38px;
     animation: scroll-left 28s linear infinite;
   }
   .marquee:hover .marquee-track { animation-play-state: paused; }
   .marquee-track img {
-    height: 280px;
-    width: auto;
+    width: 340px;
+    height: 240px;
+    margin-right: 24px;
     object-fit: cover;
     border-radius: 4px;
     flex-shrink: 0;
@@ -26,43 +26,23 @@
     100% { transform: translateX(-50%); }
   }
 </style>
- * { box-sizing: border-box; margin: 0; padding: 0; }
-body { background: transparent; overflow: hidden; }
-.marquee { width: 100%; overflow: hidden; }
-.marquee-track {
-  display: flex;
-  width: max-content;
-  animation: scroll-left 28s linear infinite;
-}
-.marquee:hover .marquee-track { animation-play-state: paused; }
-.marquee-track img {
-  width: 340px;
-  height: 240px;
-  margin-right: 38px;
-  object-fit: cover;
-  border-radius: 4px;
-  flex-shrink: 0;
-  display: block;
-}
-@keyframes scroll-left {
-  0%   { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
-}
 </head>
 <body>
   <div class="marquee">
     <div class="marquee-track">
-      <img src="%E1%BA%A2nh%201.PNG" alt="">
-      <img src="%E1%BA%A2nh%202.jpg" alt="">
-      <img src="%E1%BA%A2nh%203.jpg" alt="">
-      <img src="%E1%BA%A2nh%204%20(1).jpg" alt="">
-      <img src="%E1%BA%A2nh%205.png" alt="">
+      <!-- Cụm 1: đúng thứ tự 1 -> 5 -->
+      <img src="%E1%BA%A2nh%201.PNG" alt="Ảnh 1">
+      <img src="%E1%BA%A2nh%202.jpg" alt="Ảnh 2">
+      <img src="%E1%BA%A2nh%203.jpg" alt="Ảnh 3">
+      <img src="%E1%BA%A2nh%204%20(1).jpg" alt="Ảnh 4">
+      <img src="%E1%BA%A2nh%205.png" alt="Ảnh 5">
 
-      <img src="%E1%BA%A2nh%201.PNG" alt="">
-      <img src="%E1%BA%A2nh%202.jpg" alt="">
-      <img src="%E1%BA%A2nh%203.jpg" alt="">
-      <img src="%E1%BA%A2nh%204%20(1).jpg" alt="">
-      <img src="%E1%BA%A2nh%205.png" alt="">
+      <!-- Cụm 2: lặp lại đúng thứ tự 1 -> 5 -->
+      <img src="%E1%BA%A2nh%201.PNG" alt="Ảnh 1">
+      <img src="%E1%BA%A2nh%202.jpg" alt="Ảnh 2">
+      <img src="%E1%BA%A2nh%203.jpg" alt="Ảnh 3">
+      <img src="%E1%BA%A2nh%204%20(1).jpg" alt="Ảnh 4">
+      <img src="%E1%BA%A2nh%205.png" alt="Ảnh 5">
     </div>
   </div>
 </body>
