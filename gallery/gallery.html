@@ -26,6 +26,28 @@
     100% { transform: translateX(-50%); }
   }
 </style>
+ * { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: transparent; overflow: hidden; }
+.marquee { width: 100%; overflow: hidden; }
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: scroll-left 28s linear infinite;
+}
+.marquee:hover .marquee-track { animation-play-state: paused; }
+.marquee-track img {
+  width: 340px;
+  height: 240px;
+  margin-right: 38px;
+  object-fit: cover;
+  border-radius: 4px;
+  flex-shrink: 0;
+  display: block;
+}
+@keyframes scroll-left {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
 </head>
 <body>
   <div class="marquee">
